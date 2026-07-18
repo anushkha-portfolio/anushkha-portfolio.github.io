@@ -202,8 +202,8 @@ themeButton.addEventListener('click', function handleThemeToggle() {
     localStorage.setItem('selected-icon', getCurrentIcon());
 });
 
-/*==================== CONTACT FORM ====================*/
-/* Native POST — same pattern as Ashrine (no fetch/CORS). */
+/*==================== CONTACT FORM (FORMCARRY) ====================*/
+/* Native POST to FormCarry — same pattern as Ashrine (no fetch/CORS). */
 const contactForm = document.getElementById('contact-form');
 const contactFormStatus = document.getElementById('contact-form-status');
 const contactFormSubmit = document.getElementById('contact-form-submit');
